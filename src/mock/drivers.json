@@ -1,0 +1,13 @@
+[
+  {
+    "id": "DR-001",
+    "name": "Alex Carter",
+    "status": "available"
+  },
+  {
+    "id": "DR-002",
+    "name": "Jordan Lee",
+    "status": "on_trip"
+  }
+]
+

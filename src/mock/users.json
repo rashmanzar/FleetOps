@@ -1,0 +1,34 @@
+[
+  {
+    "username": "ops_manager",
+    "password": "password123",
+    "role": "ops_manager",
+    "displayName": "Ops Manager",
+    "id": "USER-001",
+    "name": "Maya Patel"
+  },
+  {
+    "username": "maintenance_team",
+    "password": "password123",
+    "role": "maintenance_team",
+    "displayName": "Maintenance Team",
+    "id": "USER-002",
+    "name": "Jordan Lee"
+  },
+  {
+    "username": "mechanic",
+    "password": "password123",
+    "role": "mechanic",
+    "displayName": "Mechanic",
+    "id": "USER-003",
+    "name": "Alex Chen"
+  },
+  {
+    "username": "parts_clerk",
+    "password": "password123",
+    "role": "parts_clerk",
+    "displayName": "Parts Clerk",
+    "id": "USER-004",
+    "name": "Sara Wong"
+  }
+]

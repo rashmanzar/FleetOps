@@ -1,0 +1,184 @@
+[
+  {
+    "id": "SH-001",
+    "busId": "1FLEETC5000000000",
+    "serviceDate": "2026-03-12",
+    "serviceType": "Repair",
+    "issueCategory": "Brakes",
+    "issueSummary": "Brake response delay reported during morning service",
+    "issueStatus": "Waiting Parts",
+    "maintenanceStatus": "Waiting for Parts",
+    "maintenanceStage": "Waiting for Parts",
+    "primaryPartType": "Brake Pad Kit",
+    "assignedMechanicId": "MECH-004",
+    "partsRequested": [
+      { "partId": "PART-014", "partName": "Brake Pad Kit", "quantity": 2, "status": "On Track", "eta": "2026-03-18" },
+      { "partId": "PART-015", "partName": "Brake Fluid", "quantity": 1, "status": "Ordered", "eta": "2026-03-16" }
+    ],
+    "notes": "Inspection completed. Brake pads need replacement before return to service.",
+    "completed": false
+  },
+  {
+    "id": "SH-002",
+    "busId": "1FLEET10000000000",
+    "serviceDate": "2026-03-14",
+    "serviceType": "Repair",
+    "issueCategory": "Engine",
+    "issueSummary": "Oil leak detected",
+    "issueStatus": "Repairing",
+    "maintenanceStatus": "In Repair",
+    "maintenanceStage": "In Repair",
+    "primaryPartType": "Oil Filter",
+    "assignedMechanicId": "MECH-001",
+    "partsRequested": [
+      { "partId": "PART-001", "partName": "Oil Filter", "quantity": 1, "status": "Received", "eta": null },
+      { "partId": "PART-002", "partName": "Gasket Set", "quantity": 1, "status": "Installed", "eta": null }
+    ],
+    "notes": "Oil filter and gasket replaced. Running tests.",
+    "completed": false
+  },
+  {
+    "id": "SH-003",
+    "busId": "1FLEET20000000000",
+    "serviceDate": "2026-03-15",
+    "serviceType": "Inspection",
+    "issueCategory": "Transmission",
+    "issueSummary": "Gear slip in 3rd",
+    "issueStatus": "Troubleshooting",
+    "maintenanceStatus": "Inspection Pending",
+    "maintenanceStage": "Inspection Pending",
+    "primaryPartType": "Gear",
+    "assignedMechanicId": "MECH-002",
+    "partsRequested": [
+      { "partId": "PART-G1", "partName": "Gear", "quantity": 1, "status": "Ordered", "eta": "2026-03-22" },
+      { "partId": "PART-TF1", "partName": "Transmission Fluid", "quantity": 2, "status": "On Track", "eta": "2026-03-18" }
+    ],
+    "notes": "Diagnosing transmission. May need gear assembly.",
+    "completed": false
+  },
+  {
+    "id": "SH-004",
+    "busId": "1FLEET30000000000",
+    "serviceDate": "2026-03-10",
+    "serviceType": "Repair",
+    "issueCategory": "Electrical",
+    "issueSummary": "Alternator failure",
+    "issueStatus": "Troubleshooting",
+    "maintenanceStatus": "Unassigned",
+    "maintenanceStage": "Unassigned",
+    "primaryPartType": "Alternator",
+    "assignedMechanicId": null,
+    "partsRequested": [],
+    "notes": "Alternator ordered. Bus parked until part arrives.",
+    "completed": false
+  },
+  {
+    "id": "SH-005",
+    "busId": "1FLEET40000000000",
+    "serviceDate": "2026-03-11",
+    "serviceType": "Repair",
+    "issueCategory": "Cooling",
+    "issueSummary": "Radiator leak",
+    "issueStatus": "Fixed",
+    "maintenanceStatus": "Quality Check",
+    "maintenanceStage": "Quality Check",
+    "primaryPartType": "Radiator",
+    "assignedMechanicId": "MECH-001",
+    "partsRequested": [
+      { "partId": "PART-RAD1", "partName": "Radiator", "quantity": 1, "status": "Installed", "eta": null },
+      { "partId": "PART-HOSE1", "partName": "Coolant Hose", "quantity": 2, "status": "Installed", "eta": null }
+    ],
+    "notes": "Radiator replaced. Final inspection in progress.",
+    "completed": false
+  },
+  {
+    "id": "SH-006",
+    "busId": "1FLEET50000000000",
+    "serviceDate": "2026-03-13",
+    "serviceType": "Repair",
+    "issueCategory": "Brakes",
+    "issueSummary": "Routine brake inspection – pads low",
+    "issueStatus": "Repairing",
+    "maintenanceStatus": "In Repair",
+    "maintenanceStage": "In Repair",
+    "primaryPartType": "Brake Pad Kit",
+    "assignedMechanicId": "MECH-004",
+    "partsRequested": [
+      { "partId": "PART-014", "partName": "Brake Pad Kit", "quantity": 2, "status": "Received", "eta": null }
+    ],
+    "notes": "Replacing brake pads.",
+    "completed": false
+  },
+  {
+    "id": "SH-007",
+    "busId": "1FLEETL0000000000",
+    "serviceDate": "2026-03-14",
+    "serviceType": "Repair",
+    "issueCategory": "Engine",
+    "issueSummary": "Check engine light – air filter",
+    "issueStatus": "Troubleshooting",
+    "maintenanceStatus": "Unassigned",
+    "maintenanceStage": "Unassigned",
+    "primaryPartType": "Air Filter",
+    "assignedMechanicId": null,
+    "partsRequested": [],
+    "notes": "Scheduled service – air and oil filter.",
+    "completed": false
+  },
+  {
+    "id": "SH-008",
+    "busId": "1FLEETB1000000000",
+    "serviceDate": "2026-03-12",
+    "serviceType": "Repair",
+    "issueCategory": "Electrical",
+    "issueSummary": "Battery not holding charge",
+    "issueStatus": "Waiting Parts",
+    "maintenanceStatus": "Waiting for Parts",
+    "maintenanceStage": "Waiting for Parts",
+    "primaryPartType": "Battery",
+    "assignedMechanicId": "MECH-003",
+    "partsRequested": [
+      { "partId": "PART-BAT1", "partName": "Battery", "quantity": 1, "status": "Ordered", "eta": "2026-03-21" }
+    ],
+    "notes": "Battery load test failed. Replacement ordered.",
+    "completed": false
+  },
+  {
+    "id": "SH-009",
+    "busId": "1FLEETH1000000000",
+    "serviceDate": "2026-03-15",
+    "serviceType": "Repair",
+    "issueCategory": "Cooling",
+    "issueSummary": "Overheating – thermostat suspect",
+    "issueStatus": "Repairing",
+    "maintenanceStatus": "In Repair",
+    "maintenanceStage": "In Repair",
+    "primaryPartType": "Radiator",
+    "assignedMechanicId": "MECH-001",
+    "partsRequested": [
+      { "partId": "PART-TH1", "partName": "Thermostat", "quantity": 1, "status": "Received", "eta": null },
+      { "partId": "PART-RAD1", "partName": "Radiator", "quantity": 1, "status": "Received", "eta": null }
+    ],
+    "notes": "Replacing thermostat and checking radiator.",
+    "completed": false
+  },
+  {
+    "id": "SH-010",
+    "busId": "1FLEET13000000000",
+    "serviceDate": "2026-03-11",
+    "serviceType": "Repair",
+    "issueCategory": "Transmission",
+    "issueSummary": "Transmission fluid leak",
+    "issueStatus": "Waiting Parts",
+    "maintenanceStatus": "Waiting for Parts",
+    "maintenanceStage": "Waiting for Parts",
+    "primaryPartType": "Transmission Fluid",
+    "assignedMechanicId": "MECH-002",
+    "partsRequested": [
+      { "partId": "PART-TF1", "partName": "Transmission Fluid", "quantity": 4, "status": "Ordered", "eta": "2026-03-20" },
+      { "partId": "PART-GASKET1", "partName": "Transmission Gasket", "quantity": 1, "status": "Ordered", "eta": "2026-03-20" }
+    ],
+    "notes": "Seal and fluid replacement pending.",
+    "completed": false
+  }
+]

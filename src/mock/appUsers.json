@@ -1,0 +1,6 @@
+[
+  { "id": "USER-001", "name": "Maya Patel", "role": "Ops Manager" },
+  { "id": "USER-002", "name": "Jordan Lee", "role": "Maintenance Lead" },
+  { "id": "USER-003", "name": "Alex Chen", "role": "Mechanic" },
+  { "id": "USER-004", "name": "Sara Wong", "role": "Parts Clerk" }
+]

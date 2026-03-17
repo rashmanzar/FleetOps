@@ -1,0 +1,19 @@
+[
+  {
+    "id": "VH-001",
+    "name": "Truck 1",
+    "type": "Truck",
+    "status": "available",
+    "licensePlate": "ABC-123",
+    "currentLocation": "Depot A"
+  },
+  {
+    "id": "VH-002",
+    "name": "Van 7",
+    "type": "Van",
+    "status": "in_use",
+    "licensePlate": "XYZ-789",
+    "currentLocation": "On route"
+  }
+]
+

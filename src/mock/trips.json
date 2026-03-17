@@ -1,0 +1,19 @@
+[
+  {
+    "id": "TR-1001",
+    "vehicleId": "VH-002",
+    "driverId": "DR-002",
+    "status": "in_progress",
+    "origin": "Depot A",
+    "destination": "Client X"
+  },
+  {
+    "id": "TR-1002",
+    "vehicleId": "VH-001",
+    "driverId": "DR-001",
+    "status": "completed",
+    "origin": "Client Y",
+    "destination": "Depot B"
+  }
+]
+

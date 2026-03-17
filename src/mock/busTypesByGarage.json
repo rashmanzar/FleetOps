@@ -1,0 +1,14 @@
+{
+  "summary": {
+    "total": 300,
+    "garage1": 175,
+    "garage2": 125
+  },
+  "byType": [
+    { "busType": "Standard 40ft", "total": 180, "garage1": 105, "garage2": 75 },
+    { "busType": "Articulated 60ft", "total": 30, "garage1": 18, "garage2": 12 },
+    { "busType": "Mini Bus / Shuttle", "total": 50, "garage1": 28, "garage2": 22 },
+    { "busType": "Wheelchair Accessible", "total": 25, "garage1": 15, "garage2": 10 },
+    { "busType": "Electric Bus", "total": 15, "garage1": 9, "garage2": 6 }
+  ]
+}

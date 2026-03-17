@@ -1,0 +1,7 @@
+[
+  { "id": "MECH-001", "name": "Alex Chen", "garage": "Garage 1", "expertise": "Engine", "level": "Senior", "assignedBusCount": 2 },
+  { "id": "MECH-002", "name": "Sam Rivera", "garage": "Garage 1", "expertise": "Transmission", "level": "Standard", "assignedBusCount": 1 },
+  { "id": "MECH-003", "name": "Jordan Lee", "garage": "Garage 1", "expertise": "Electrical", "level": "Senior", "assignedBusCount": 0 },
+  { "id": "MECH-004", "name": "Priya Singh", "garage": "Garage 2", "expertise": "Brakes", "level": "Senior", "assignedBusCount": 3 },
+  { "id": "MECH-005", "name": "Casey Kim", "garage": "Garage 2", "expertise": "Engine", "level": "Standard", "assignedBusCount": 1 }
+]

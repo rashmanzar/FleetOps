@@ -1,0 +1,14 @@
+[
+  { "routeId": "R1", "name": "Downtown Loop", "area": "Downtown Vancouver" },
+  { "routeId": "R2", "name": "UBC – Downtown Connector", "area": "West Vancouver" },
+  { "routeId": "R3", "name": "Richmond Airport Express", "area": "Richmond / YVR" },
+  { "routeId": "R4", "name": "North Shore Connector", "area": "North Vancouver" },
+  { "routeId": "R5", "name": "Burnaby – Metrotown Line", "area": "Burnaby" },
+  { "routeId": "R6", "name": "Surrey Central Line", "area": "Surrey" },
+  { "routeId": "R7", "name": "Commercial – Broadway Line", "area": "East Vancouver" },
+  { "routeId": "R8", "name": "Fraser Valley Connector", "area": "Langley / Abbotsford" },
+  { "routeId": "R9", "name": "Hospital Shuttle", "area": "Vancouver General Hospital" },
+  { "routeId": "R10", "name": "University Shuttle", "area": "UBC / SFU" },
+  { "routeId": "R11", "name": "Stanley Park Shuttle", "area": "Stanley Park" },
+  { "routeId": "R12", "name": "Industrial Park Route", "area": "South Vancouver Industrial" }
+]

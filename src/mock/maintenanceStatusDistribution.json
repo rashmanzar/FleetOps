@@ -1,0 +1,18 @@
+{
+  "overall": [
+    { "maintenanceStatus": "Unassigned", "count": 3 },
+    { "maintenanceStatus": "Inspection Pending", "count": 4 },
+    { "maintenanceStatus": "In Progress", "count": 8 },
+    { "maintenanceStatus": "Waiting for Parts", "count": 7 },
+    { "maintenanceStatus": "Ready for Pickup", "count": 3 }
+  ],
+  "total": 25,
+  "byGarage": [
+    { "maintenanceStatus": "Unassigned", "garage1": 2, "garage2": 1, "total": 3 },
+    { "maintenanceStatus": "Inspection Pending", "garage1": 2, "garage2": 2, "total": 4 },
+    { "maintenanceStatus": "In Progress", "garage1": 5, "garage2": 3, "total": 8 },
+    { "maintenanceStatus": "Waiting for Parts", "garage1": 4, "garage2": 3, "total": 7 },
+    { "maintenanceStatus": "Ready for Pickup", "garage1": 1, "garage2": 2, "total": 3 },
+    { "maintenanceStatus": "Total", "garage1": 14, "garage2": 11, "total": 25 }
+  ]
+}

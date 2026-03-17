@@ -1,0 +1,16 @@
+{
+  "overall": [
+    { "fleetStatus": "Operational", "count": 235 },
+    { "fleetStatus": "Service Due Soon", "count": 25 },
+    { "fleetStatus": "Service Overdue", "count": 15 },
+    { "fleetStatus": "Out of Service", "count": 25 }
+  ],
+  "total": 300,
+  "byGarage": [
+    { "fleetStatus": "Operational", "garage1": 137, "garage2": 98, "total": 235 },
+    { "fleetStatus": "Service Due Soon", "garage1": 15, "garage2": 10, "total": 25 },
+    { "fleetStatus": "Service Overdue", "garage1": 9, "garage2": 6, "total": 15 },
+    { "fleetStatus": "Out of Service", "garage1": 14, "garage2": 11, "total": 25 },
+    { "fleetStatus": "Total", "garage1": 175, "garage2": 125, "total": 300 }
+  ]
+}
