@@ -42,7 +42,7 @@ onMounted(async () => {
   <div class="app-shell">
     <AppHeader @logout="logout?.()" />
 
-    <main class="app-main">
+    <main class="app-main" v-if="!currentUser">
       <section class="summary-cards">
         <article class="summary-card">
           <h2>Vehicles</h2>
