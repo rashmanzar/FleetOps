@@ -504,7 +504,7 @@ watch(consolidatedSortBy, (val) => {
           </div>
         </div>
         <div class="filter-group filter-group--dropdown">
-          <label>Part type</label>
+          <label>Part name</label>
           <button
             type="button"
             class="dropdown-trigger"
